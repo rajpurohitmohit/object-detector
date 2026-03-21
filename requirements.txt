@@ -1,0 +1,5 @@
+# Computer Vision Libraries
+opencv-python==4.8.1.78
+ultralytics==8.0.205
+jupyter==1.0.0
+ipykernel==6.26.0
